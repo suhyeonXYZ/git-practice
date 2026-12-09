@@ -1,2 +1,2 @@
 ﻿# git-practice
-git-practice (main 버전)
+git-practice (feature merge)
